@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoCharge - Smart Energy Management App</title>
+  <style>
+    /* Reset and base styling */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      color: #333;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background: #019874;
+      color: white;
+      padding: 20px 0;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #019874, #03ecb6);
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      background: white;
+      color: #019874;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #eaeaea;
+    }
+
+    .features {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: #f0f0f0;
+    }
+
+    .features h2 {
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .feature-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .feature {
+      background: white;
+      border-radius: 10px;
+      padding: 25px;
+      width: 280px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .feature h3 {
+      margin-bottom: 10px;
+      color: #019874;
+    }
+
+    /* Registration form section */
+    .register-section {
+      padding: 60px 20px;
+      display: flex;
+      justify-content: center;
+      background-color: #e8f0f8;
+    }
+
+    .register-container {
+      background: #fff;
+      padding: 40px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .register-container h2 {
+      text-align: center;
+      color: #00b894;
+      margin-bottom: 25px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      font-weight: 500;
+      margin-bottom: 5px;
+      color: #333;
+    }
+
+    input {
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+      transition: border-color 0.3s;
+    }
+
+    input:focus {
+      border-color: #00b894;
+      outline: none;
+    }
+
+    .register-container button {
+      background-color: #00b894;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.3s;
+    }
+
+    .register-container button:hover {
+      background-color: #019874;
+    }
+
+    .login-link {
+      text-align: center;
+      margin-top: 15px;
+      color: #555;
+      font-size: 0.9rem;
+    }
+
+    .login-link a {
+      color: #00b894;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .login-link a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #019874;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+      nav {
+        margin-top: 10px;
+      }
+      .feature-list {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>EcoCharge</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#register">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Save electricity with EcoCharge ⚡</h1>
+    <p>A smart energy management app that helps users monitor and reduce electricity usage, save on bills, and promote sustainable habits.</p>
+    <button onclick="document.getElementById('register').scrollIntoView({behavior: 'smooth'})">Get Started</button>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="features">
+    <h2>Our Features</h2>
+    <div class="feature-list">
+      <div class="feature">
+        <h3>Real-Time Energy Monitoring</h3>
+        <p>Provides live data on your home’s electricity usage.</p>
+      </div>
+      <div class="feature">
+        <h3>Smart Savings Insights</h3>
+        <p>Analyzes consumption patterns and recommends personalized tips to cut costs.</p>
+      </div>
+      <div class="feature">
+        <h3>Sustainability Tracker</h3>
+        <p>Eco-friendly living by tracking your carbon footprint reduction and rewarding you for meeting energy-saving goals.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Section -->
+  <section id="register" class="register-section">
+    <div class="register-container">
+      <h2>Register here for early access!</h2>
+      <form id="registerForm" method="POST">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <button type="submit">Register</button>
+
+        <!-- Success message placeholder -->
+        <p id="successMessage" style="display:none; color:#00b894; text-align:center; margin-top:15px; font-weight:600;"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 EcoCharge. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    const form = document.getElementById('registerForm');
+    const successMessage = document.getElementById('successMessage');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault(); // Prevent page reload
+
+      // Get form values
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+
+      // Save to localStorage (demo purposes)
+      const users = JSON.parse(localStorage.getItem('ecoChargeUsers')) || [];
+      users.push({ name, email });
+      localStorage.setItem('ecoChargeUsers', JSON.stringify(users));
+
+      // Show inline success message
+      successMessage.textContent = `Thank you, ${name}! Your registration was successful.`;
+      successMessage.style.display = 'block';
+
+      // Clear form fields
+      form.reset();
+
+      // Hide the message after 5 seconds
+      setTimeout(() => {
+        successMessage.style.display = 'none';
+      }, 5000);
+    });
+  </script>
+</body>
+</html>
